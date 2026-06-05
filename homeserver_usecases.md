@@ -167,8 +167,3 @@
 106. **Stable Diffusion** — local image generation on CPU, free forever
 
 ---
-
-*Hardware: Dell Wyse 5070 — Ubuntu Server 24.04 LTS — Docker Compose*
-*Storage: 480GB SSD (photos) + 2x 1TB HDD (media, mergerfs pool)*
-*Network: Ethernet 1Gbps + Tailscale remote access*
-*Last updated: June 2026*
